@@ -1,0 +1,11 @@
+# ninja log v6
+22	228	7656529086706332	CMakeFiles/Projekt1.dir/TabliceGenerator.cpp.obj	98eadc7ebea4f5aa
+23	361	7656556825131094	CMakeFiles/Projekt1.dir/ListaJednokierunkowa.cpp.obj	27a641c140965bc7
+13	358	7656550273443842	CMakeFiles/Projekt1.dir/main.cpp.obj	4bf404b8f277940e
+14	370	7656556825039148	CMakeFiles/Projekt1.dir/TablicaDynamiczna.cpp.obj	c5980c0b2dbfad53
+370	448	7656556828590348	Projekt1.exe	dc362d78442725cf
+2	223	7656626375889444	build.ninja	80de63ba8df6f65b
+13	352	7656660692152543	CMakeFiles/Projekt1.dir/ListaJednokierunkowa.cpp.obj	27a641c140965bc7
+352	444	7656660695547628	Projekt1.exe	dc362d78442725cf
+14	355	7656662661437891	CMakeFiles/Projekt1.dir/main.cpp.obj	4bf404b8f277940e
+355	435	7656662664856346	Projekt1.exe	dc362d78442725cf
